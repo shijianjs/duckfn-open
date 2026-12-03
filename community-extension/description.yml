@@ -12,7 +12,7 @@ extension:
 
 repo:
   github: shijianjs/duckfn-open
-  ref: 6995c11bb78279aab4caf5b11f3d0df3011fb3a7
+  ref: 7ba61a978b65a81c021620e4f828f31a0f6633f2
 
 docs:
   hello_world: |

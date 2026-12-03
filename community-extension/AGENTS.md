@@ -19,7 +19,7 @@
 文档页的代码块，写歪了不会有人报错（跑的时候别真去 launch —— 会起进程那句用 `EXPLAIN` 代替）。
 
 **首次提交**：2026-10-15，[#3078](https://github.com/duckdb/community-extensions/pull/3078)。
-`extension.version` 与 `repo.ref` 都指向 **v0.1.0**（`6995c11bb78279aab4caf5b11f3d0df3011fb3a7`）；
+`extension.version` 与 `repo.ref` 都指向 **v0.1.1**（`6995c11bb78279aab4caf5b11f3d0df3011fb3a7`）；
 原先与 `ref` 同一个提交的 `repo.ref_next` 已在 DuckDB 2.0 转正后删除（见下面那节）。之后每次发版回来改
 `ref`（见下面「每次发版都要回来改」）。本文件下面提到的路径与用户名也照本机实际情况核对一遍。
 
@@ -30,7 +30,7 @@
 
 这份文件会被原样复制到上游，所以刻意保持「只有字段」。需要解释的东西写在本文件里，不要写回 YAML。
 
-`repo.ref` 写**发布那一版的提交 SHA（40 位）**（`git rev-list -n 1 v0.1.0`），**不要写 `main`、也不要写
+`repo.ref` 写**发布那一版的提交 SHA（40 位）**（`git rev-list -n 1 v0.1.1`），**不要写 `main`、也不要写
 tag 名**。三者都是合法 git ref、社区仓都能照着 clone，但上游已收录的扩展清一色用提交 SHA
 （`extensions/h3`、`extensions/orc` 都是），跟着走既不用解释，也天生不可变 —— 注册项指向的东西不会随时
 间漂移。写 `main` 的代价是实打实的：构建出来的二进制会自称 main 上的开发版本（`X.Y.Z-dev.N`），与这里

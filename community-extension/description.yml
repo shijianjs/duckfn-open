@@ -1,7 +1,7 @@
 extension:
   name: duckfn_open
   description: Wrap Rust's open and sanitize-filename crates for SQL — open a path, a URL or the output of a query with your desktop's own program, and turn a string into a usable file name
-  version: 0.1.0
+  version: 0.1.1
   language: Rust
   build: cargo
   license: MIT

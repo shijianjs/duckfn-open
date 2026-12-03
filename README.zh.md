@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/static/img/logo.png" alt="duckfn_open logo" width="180" />
+  <img src="docs/static/img/logo.svg" alt="duckfn_open logo" width="180" />
 </div>
 
 [English](README.md) | [简体中文](README.zh.md)
